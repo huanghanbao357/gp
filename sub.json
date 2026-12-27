@@ -14,7 +14,7 @@
       "key": "vv",
       "name": "Vv源",
       "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/huanghanbao357/gp@main/vv.py",
+      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/vv.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -23,7 +23,7 @@
       "key": "src02",
       "name": "02源",
       "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/huanghanbao357/gp@main/src02.py",
+      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/src02.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -32,7 +32,7 @@
       "key": "token",
       "name": "Token源",
       "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/huanghanbao357/gp@main/token.py",
+      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/token.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -41,7 +41,7 @@
       "key": "tv158",
       "name": "TV158聚合",
       "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/huanghanbao357/gp@main/tv158.py",
+      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/tv158.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -50,7 +50,7 @@
       "key": "src1",
       "name": "源1",
       "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/huanghanbao357/gp@main/src1.py",
+      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/src1.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -59,7 +59,7 @@
       "key": "hsck",
       "name": "hsck",
       "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/huanghanbao357/gp@main/hsck.py",
+      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/hsck.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -68,7 +68,7 @@
       "key": "teenxy",
       "name": "TEENXY聚合",
       "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/huanghanbao357/gp@main/teenxy.py",
+      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/teenxy.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
