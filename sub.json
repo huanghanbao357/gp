@@ -93,7 +93,7 @@
     },
     {
       "key": "qingniu",
-      "name": "青牛影院",
+      "name": "青牛影视",
       "type": 3,
       "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/qingniu.py",
       "searchable": 1,
@@ -102,7 +102,7 @@
     },
     {
       "key": "xamd",
-      "name": "xamd源",
+      "name": "青蛙影视",
       "type": 3,
       "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/xamd.py",
       "searchable": 1,
@@ -111,7 +111,7 @@
     },
     {
       "key": "sypfjy",
-      "name": "sypfjy源",
+      "name": "视觉影院",
       "type": 3,
       "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/sypfjy.py",
       "searchable": 1,
@@ -120,7 +120,7 @@
     },
     {
       "key": "htjht",
-      "name": "htjht源",
+      "name": "手机影院",
       "type": 3,
       "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/htjht.py",
       "searchable": 1,
