@@ -90,6 +90,96 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
+    },
+    {
+      "key": "qingniu",
+      "name": "青牛影院",
+      "type": 3,
+      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/qingniu.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "xamd",
+      "name": "xamd源",
+      "type": 3,
+      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/xamd.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "sypfjy",
+      "name": "sypfjy源",
+      "type": 3,
+      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/sypfjy.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "htjht",
+      "name": "htjht源",
+      "type": 3,
+      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/htjht.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "yixi",
+      "name": "一席",
+      "type": 3,
+      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/yixi.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "vidhub",
+      "name": "VidHub影视",
+      "type": 3,
+      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/vidhub.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "porna91",
+      "name": "91porna",
+      "type": 3,
+      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/porna91.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cg51",
+      "name": "51吃瓜",
+      "type": 3,
+      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/cg51.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "dora",
+      "name": "dora源",
+      "type": 3,
+      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/dora.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "huadys",
+      "name": "huadys源",
+      "type": 3,
+      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/huadys.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     }
   ],
   "lives": [
