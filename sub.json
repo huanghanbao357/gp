@@ -180,6 +180,60 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
+    },
+    {
+      "key": "lvguo",
+      "name": "绿果短剧",
+      "type": 3,
+      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/lvguo.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "wwgz",
+      "name": "wwgz",
+      "type": 3,
+      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/wwgz.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "wangwang",
+      "name": "旺旺影视",
+      "type": 3,
+      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/wangwang.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "aidj2026",
+      "name": "2026AI短剧",
+      "type": 3,
+      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/aidj2026.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "luolidao",
+      "name": "萝莉岛",
+      "type": 3,
+      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/luolidao.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "lb",
+      "name": "LB资源",
+      "type": 3,
+      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/lb.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     }
   ],
   "lives": [
