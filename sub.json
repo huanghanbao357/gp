@@ -92,6 +92,13 @@
       "filterable": 1
     }
   ],
-  "lives": [],
+  "lives": [
+    {
+      "name": "央视直播",
+      "type": 0,
+      "url": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/live.txt",
+      "playerType": 1
+    }
+  ],
   "parses": []
 }
