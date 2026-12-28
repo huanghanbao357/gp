@@ -113,21 +113,6 @@ class Spider(BaseSpider):
             "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
             "Accept-Language": "en-US,en;q=0.9,zh-CN;q=0.8",
         }
-        # FongMi net API first
-        try:
-            resp = self.net.req(url, {"headers": headers, "timeout": TIMEOUT_MS, "buffer": 3})
-            if not resp.get("error") and 200 <= resp.get("code", 0) < 400:
-                raw = resp.get("content", b"")
-                if isinstance(raw, str) and raw:
-                    return raw
-                if isinstance(raw, (bytes, bytearray)) and raw:
-                    if raw[:2] == b"\x1f\x8b":
-                        try: raw = gzip.decompress(bytes(raw))
-                        except Exception: pass
-                    return bytes(raw).decode("utf-8", errors="ignore")
-        except Exception:
-            pass
-        # urllib fallback for Chaquopy / 忘川
         try:
             from urllib.request import Request, urlopen
             req = Request(url, headers=headers)
