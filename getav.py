@@ -101,6 +101,38 @@ GENRE_LIST = [
 
 
 class Spider(BaseSpider):
+
+    # --- urllib 请求层:覆盖宿主 FongMi self.fetch ---
+    def log(self, msg):
+        print(msg)
+
+    def fetch(self, url, params=None, cookies=None, headers=None, timeout=15, verify=True):
+        import gzip as _gz, ssl as _ssl
+        from urllib.request import Request as _Req, urlopen as _open
+        from urllib.error import HTTPError as _HE
+        from urllib.parse import urlencode as _ue
+        if params:
+            url = url + ("&" if "?" in url else "?") + _ue(params)
+        h = dict(headers or {})
+        if cookies:
+            h["Cookie"] = "; ".join("%s=%s" % kv for kv in cookies.items()) if isinstance(cookies, dict) else str(cookies)
+        req = _Req(url, headers=h)
+        try:
+            with _open(req, timeout=timeout) as r:
+                data = r.read()
+        except _HE as e:
+            data = e.read()
+        except Exception:
+            ctx = _ssl._create_unverified_context()
+            with _open(req, timeout=timeout, context=ctx) as r:
+                data = r.read()
+        if data[:2] == b"\x1f\x8b":
+            try:
+                data = _gz.decompress(data)
+            except Exception:
+                pass
+        return data.decode("utf-8", "ignore")
+
     def __init__(self, *args, **kwargs):
         try:
             super(Spider, self).__init__(*args, **kwargs)

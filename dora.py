@@ -18,6 +18,48 @@ except Exception:
 
 
 class Spider(BaseSpider):
+
+    # --- urllib 请求层:覆盖宿主 FongMi self.fetch,忘川里不再走宿主网络接口 ---
+    def fetch(self, url, headers=None, **kw):
+        import gzip as _gz, ssl as _ssl
+        from urllib.request import Request as _Req, urlopen as _open
+        from urllib.error import HTTPError as _HE
+        timeout = kw.get("timeout", 15)
+        if isinstance(timeout, (list, tuple)):
+            timeout = timeout[-1]
+        data = kw.get("data")
+        if isinstance(data, dict):
+            from urllib.parse import urlencode as _ue
+            data = _ue(data).encode()
+        elif isinstance(data, str):
+            data = data.encode()
+        req = _Req(url, data=data, headers=headers or {})
+        try:
+            with _open(req, timeout=timeout) as r:
+                raw, code, final = r.read(), getattr(r, "status", 200), r.geturl()
+        except _HE as e:
+            raw, code, final = e.read(), e.code, url
+        except Exception:
+            ctx = _ssl._create_unverified_context()
+            with _open(req, timeout=timeout, context=ctx) as r:
+                raw, code, final = r.read(), getattr(r, "status", 200), r.geturl()
+        if raw[:2] == b"\x1f\x8b":
+            try:
+                raw = _gz.decompress(raw)
+            except Exception:
+                pass
+        class _R(object):
+            pass
+        o = _R()
+        o.content = raw
+        o.text = raw.decode("utf-8", "ignore")
+        o.status_code = code
+        o.url = final
+        return o
+
+    def post(self, url, data=None, headers=None, **kw):
+        return self.fetch(url, headers=headers, data=data, **kw)
+
     HOST = "https://www.dora-video.cn"
     UA = ("Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 "
           "(KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36")

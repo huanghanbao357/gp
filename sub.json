@@ -41,7 +41,7 @@
       "key": "teenxy",
       "name": "全网高颜值优化版",
       "type": 3,
-      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/teenxy.py",
+      "api": "https://huanghanbao357.github.io/gp/teenxy.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -50,7 +50,7 @@
       "key": "sm",
       "name": "SM源",
       "type": 3,
-      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/sm.py",
+      "api": "https://huanghanbao357.github.io/gp/sm.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -86,7 +86,7 @@
       "key": "dora",
       "name": "dora源",
       "type": 3,
-      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/dora.py",
+      "api": "https://huanghanbao357.github.io/gp/dora.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -104,7 +104,7 @@
       "key": "wangwang",
       "name": "旺旺(农民)影视",
       "type": 3,
-      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/wangwang.py",
+      "api": "https://huanghanbao357.github.io/gp/wangwang.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -158,7 +158,7 @@
       "key": "getav",
       "name": "GetAV",
       "type": 3,
-      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/getav.py",
+      "api": "https://huanghanbao357.github.io/gp/getav.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -167,7 +167,7 @@
       "key": "quanwang",
       "name": "全网影视",
       "type": 3,
-      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/quanwang.py",
+      "api": "https://huanghanbao357.github.io/gp/quanwang.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -176,7 +176,7 @@
       "key": "quanwang-final",
       "name": "全网影视最终版",
       "type": 3,
-      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/quanwang-final.py",
+      "api": "https://huanghanbao357.github.io/gp/quanwang-final.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1

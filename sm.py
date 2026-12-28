@@ -80,6 +80,59 @@ class Spider(BaseSpider):
             "Version/17.0 Mobile/15E148 Safari/604.1"
         )
         self._token_from_ext = False
+        self._local_store = {}
+
+    # --- urllib 请求层:替代宿主 FongMi self.net.req / self.local ---
+    def _net_req(self, url, options=None):
+        import gzip as _gz, ssl as _ssl
+        from urllib.request import Request as _Req, urlopen as _open
+        from urllib.error import HTTPError as _HE
+        options = options or {}
+        headers = dict(options.get("headers") or {})
+        timeout = options.get("timeout", TIMEOUT_MS)
+        timeout = timeout / 1000.0 if timeout and timeout > 100 else (timeout or 8)
+        data = None
+        if str(options.get("method", "")).upper() == "POST" or options.get("data") is not None:
+            body = options.get("data")
+            if isinstance(body, (dict, list)):
+                data = json.dumps(body).encode()
+            elif isinstance(body, str):
+                data = body.encode()
+            else:
+                data = body
+        req = _Req(url, data=data, headers=headers)
+        try:
+            try:
+                with _open(req, timeout=timeout) as r:
+                    raw, code = r.read(), getattr(r, "status", 200)
+            except _HE as e:
+                raw, code = e.read(), e.code
+            except Exception:
+                ctx = _ssl._create_unverified_context()
+                with _open(req, timeout=timeout, context=ctx) as r:
+                    raw, code = r.read(), getattr(r, "status", 200)
+        except Exception as e:
+            return {"error": str(e), "code": 0, "content": b""}
+        if raw[:2] == b"\x1f\x8b":
+            try:
+                raw = _gz.decompress(raw)
+            except Exception:
+                pass
+        return {"code": code, "content": raw}
+
+    class _Local(object):
+        def __init__(self, store):
+            self._s = store
+        def get(self, k, d=""):
+            return self._s.get(k, d)
+        def set(self, k, v):
+            self._s[k] = v
+        def delete(self, k):
+            self._s.pop(k, None)
+
+    @property
+    def local(self):
+        return Spider._Local(self._local_store)
 
     def init(self, extend=""):
         options = {}
@@ -140,7 +193,7 @@ class Spider(BaseSpider):
             options["method"] = "POST"
             options["postType"] = "json"
             options["data"] = post_body
-        resp = self.net.req(url, options)
+        resp = self._net_req(url, options)
         if resp.get("error"):
             raise RuntimeError(str(resp.get("error")))
         code = resp.get("code", 0)
@@ -634,7 +687,7 @@ class Spider(BaseSpider):
         url = str(params.get("url") or "")
         if not url.startswith("http"):
             return [404, "text/plain", b"not found"]
-        resp = self.net.req(url, {
+        resp = self._net_req(url, {
             "headers": {
                 "User-Agent": self._ua,
                 "Referer": self.host + "/",
