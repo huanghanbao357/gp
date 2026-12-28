@@ -209,25 +209,6 @@
       "filterable": 1
     }
   ],
-  "lives": [
-    {
-      "name": "央视直播",
-      "type": 0,
-      "url": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/live.txt",
-      "playerType": 1
-    },
-    {
-      "name": "4K直播",
-      "type": 0,
-      "url": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/live4k.txt",
-      "playerType": 1
-    },
-    {
-      "name": "港台直播",
-      "type": 0,
-      "url": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/livehk.txt",
-      "playerType": 1
-    }
-  ],
+  "lives": [],
   "parses": []
 }
