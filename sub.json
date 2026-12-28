@@ -20,15 +20,6 @@
       "filterable": 1
     },
     {
-      "key": "token",
-      "name": "Token源",
-      "type": 3,
-      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/token.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "tv158",
       "name": "TV158聚合",
       "type": 3,
