@@ -47,15 +47,6 @@
       "filterable": 1
     },
     {
-      "key": "sm",
-      "name": "SM源",
-      "type": 3,
-      "api": "https://huanghanbao357.github.io/gp/sm.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "sypfjy",
       "name": "视觉影院",
       "type": 3,
