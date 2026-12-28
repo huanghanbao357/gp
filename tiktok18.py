@@ -108,51 +108,37 @@ class Spider(BaseSpider):
 
     def _fetch(self, url):
         headers = {
-            ('User-Age'+'nt'): UA,
+            "User-Agent": UA,
             "Referer": self.host + "/",
-            "Accept": ("te"+"xt/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8"),
-            ("A"+"ccept-Language"): ("en-US,e"+"n;q=0.9,zh-CN;q=0.8"),
+            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
+            "Accept-Language": "en-US,en;q=0.9,zh-CN;q=0.8",
         }
+        # FongMi net API first
         try:
-            resp = self.net.req(url, {
-                "headers": headers,
-                "timeout": TIMEOUT_MS,
-                "buffer": 3,
-            })
+            resp = self.net.req(url, {"headers": headers, "timeout": TIMEOUT_MS, "buffer": 3})
+            if not resp.get("error") and 200 <= resp.get("code", 0) < 400:
+                raw = resp.get("content", b"")
+                if isinstance(raw, str) and raw:
+                    return raw
+                if isinstance(raw, (bytes, bytearray)) and raw:
+                    if raw[:2] == b"\x1f\x8b":
+                        try: raw = gzip.decompress(bytes(raw))
+                        except Exception: pass
+                    return bytes(raw).decode("utf-8", errors="ignore")
+        except Exception:
+            pass
+        # urllib fallback for Chaquopy / 忘川
+        try:
+            from urllib.request import Request, urlopen
+            req = Request(url, headers=headers)
+            with urlopen(req, timeout=15) as r:
+                raw = r.read()
+            if raw[:2] == b"\x1f\x8b":
+                try: raw = gzip.decompress(raw)
+                except Exception: pass
+            return raw.decode("utf-8", errors="ignore")
         except Exception:
             return ""
-        if resp.get("error"):
-            return ""
-        code = resp.get("code", 0)
-        if not 200 <= code < 400:
-            return ""
-        raw = resp.get("content", b"")
-        if isinstance(raw, str):
-            return raw
-        headers_out = resp.get("headers") or {}
-        enc = ""
-        if isinstance(headers_out, dict):
-            enc = headers_out.get(("Content-"+"Encoding"), "") or ""
-            if isinstance(enc, list):
-                enc = enc[0] if enc else ""
-            enc = str(enc).lower()
-        if raw.startswith(b"\x1f\x8b") or enc == "gzip":
-            try:
-                raw = gzip.decompress(raw)
-            except Exception:
-                pass
-        elif enc == "deflate":
-            try:
-                raw = zlib.decompress(raw)
-            except Exception:
-                try:
-                    raw = zlib.decompress(raw, -zlib.MAX_WBITS)
-                except Exception:
-                    pass
-        try:
-            return raw.decode("utf-8")
-        except Exception:
-            return raw.decode("latin1", errors="ignore")
 
     def _cat_url(self, tid):
         if not tid or tid == "all":

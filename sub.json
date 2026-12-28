@@ -185,7 +185,7 @@
       "key": "tiktok18",
       "name": "TikTok18",
       "type": 3,
-      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/tiktok18.py",
+      "api": "https://huanghanbao357.github.io/gp/tiktok18.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
