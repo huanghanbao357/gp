@@ -180,6 +180,15 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
+    },
+    {
+      "key": "tiktok18",
+      "name": "TikTok18",
+      "type": 3,
+      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/tiktok18.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     }
   ],
   "lives": [],
