@@ -234,6 +234,87 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
+    },
+    {
+      "key": "gulu",
+      "name": "咕噜咕噜",
+      "type": 3,
+      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/gulu.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "guazi",
+      "name": "瓜子视频",
+      "type": 3,
+      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/guazi.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "juhe",
+      "name": "聚合影视",
+      "type": 3,
+      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/juhe.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "haijiao",
+      "name": "海角网",
+      "type": 3,
+      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/haijiao.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "heimao",
+      "name": "黑猫动漫",
+      "type": 3,
+      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/heimao.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "niuniu",
+      "name": "牛牛视频",
+      "type": 3,
+      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/niuniu.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "juzhi",
+      "name": "橘汁视频",
+      "type": 3,
+      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/juzhi.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "xingba",
+      "name": "杏吧",
+      "type": 3,
+      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/xingba.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "getav",
+      "name": "GetAV",
+      "type": 3,
+      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/getav.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     }
   ],
   "lives": [
@@ -241,6 +322,18 @@
       "name": "央视直播",
       "type": 0,
       "url": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/live.txt",
+      "playerType": 1
+    },
+    {
+      "name": "4K直播",
+      "type": 0,
+      "url": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/live4k.txt",
+      "playerType": 1
+    },
+    {
+      "name": "港台直播",
+      "type": 0,
+      "url": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/livehk.txt",
       "playerType": 1
     }
   ],
