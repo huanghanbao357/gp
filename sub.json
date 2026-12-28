@@ -20,15 +20,6 @@
       "filterable": 1
     },
     {
-      "key": "src02",
-      "name": "02源",
-      "type": 3,
-      "api": "https://fastly.jsdelivr.net/gh/huanghanbao357/gp@main/src02.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "token",
       "name": "Token源",
       "type": 3,
